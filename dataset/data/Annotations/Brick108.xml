@@ -1,0 +1,37 @@
+<annotation>
+	<folder>jpg</folder>
+	<filename>rubbish2025\Mydataset\original_dataset\Brick108.jpg</filename>
+	<source>
+		<database>hulan</database>
+	</source>
+	<size>
+		<width>500</width>
+		<height>500</height>
+		<depth>3</depth>
+	</size>
+		<segmented>0</segmented>
+	<object>
+		<name>other_rubbish</name>
+		<pose>Unspecified</pose>
+		<truncated>0</truncated>
+		<difficult>0</difficult>
+		<bndbox>
+			<xmin>28.624535315985128</xmin>
+			<ymin>51.858736059479554</ymin>
+			<xmax>275.83643122676585</xmax>
+			<ymax>316.1710037174721</ymax>
+		</bndbox>
+	</object>
+	<object>
+		<name>other_rubbish</name>
+		<pose>Unspecified</pose>
+		<truncated>0</truncated>
+		<difficult>0</difficult>
+		<bndbox>
+			<xmin>213.38289962825277</xmin>
+			<ymin>134.75836431226767</ymin>
+			<xmax>481.7843866171004</xmax>
+			<ymax>431.04089219330854</ymax>
+		</bndbox>
+	</object>
+</annotation>

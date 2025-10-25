@@ -1,0 +1,25 @@
+<annotation>
+	<folder>jpg</folder>
+	<filename>rubbish2025\Mydataset\original_dataset\Battery(1,2,5)30.jpg</filename>
+	<source>
+		<database>hulan</database>
+	</source>
+	<size>
+		<width>500</width>
+		<height>443</height>
+		<depth>3</depth>
+	</size>
+		<segmented>0</segmented>
+	<object>
+		<name>harmful_rubbish</name>
+		<pose>Unspecified</pose>
+		<truncated>0</truncated>
+		<difficult>0</difficult>
+		<bndbox>
+			<xmin>34.375</xmin>
+			<ymin>62.94736842105263</ymin>
+			<xmax>208.7171052631579</xmax>
+			<ymax>406.6973684210526</ymax>
+		</bndbox>
+	</object>
+</annotation>

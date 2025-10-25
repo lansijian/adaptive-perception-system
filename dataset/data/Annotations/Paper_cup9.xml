@@ -1,0 +1,25 @@
+<annotation>
+	<folder>jpg</folder>
+	<filename>rubbish2025\Mydataset\original_dataset\Paper_cup9.jpg</filename>
+	<source>
+		<database>hulan</database>
+	</source>
+	<size>
+		<width>500</width>
+		<height>500</height>
+		<depth>3</depth>
+	</size>
+		<segmented>0</segmented>
+	<object>
+		<name>recyclable_rubbish</name>
+		<pose>Unspecified</pose>
+		<truncated>0</truncated>
+		<difficult>0</difficult>
+		<bndbox>
+			<xmin>99.25650557620818</xmin>
+			<ymin>80.11152416356877</ymin>
+			<xmax>369.14498141263937</xmax>
+			<ymax>402.41635687732344</ymax>
+		</bndbox>
+	</object>
+</annotation>

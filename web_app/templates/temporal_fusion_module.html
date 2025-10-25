@@ -1,0 +1,216 @@
+        <!-- 时序融合模块详情 -->
+        <div id="temporal-fusion-detail" class="module-detail-page">
+            <div class="max-w-6xl mx-auto p-6">
+                <button onclick="closeModuleDetail()" class="mb-6 flex items-center space-x-2 text-gray-300 hover:text-white transition-colors glass-effect px-4 py-2 rounded-xl">
+                    <i data-lucide="arrow-left" class="w-5 h-5"></i>
+                    <span>返回系统架构</span>
+                </button>
+                
+                <div class="text-center mb-12">
+                    <div class="w-32 h-32 mx-auto mb-6 bg-gradient-to-br from-orange-400 to-red-600 rounded-3xl flex items-center justify-center">
+                        <i data-lucide="layers" class="w-16 h-16 text-white"></i>
+                    </div>
+                    <h1 class="text-5xl font-black text-white mb-4 glow-text">时序融合模块</h1>
+                    <p class="text-xl text-gray-300">V2-DTFN Core Innovation - Dynamic Temporal Fusion Network</p>
+                </div>
+                
+                <!-- V2-DTFN核心架构 -->
+                <div class="architecture-diagram mb-8">
+                    <h2 class="text-2xl font-bold text-white mb-6 flex items-center">
+                        <i data-lucide="zap" class="w-6 h-6 mr-2 text-orange-400"></i>
+                        V2-DTFN 核心创新架构
+                    </h2>
+                    
+                    <div class="grid md:grid-cols-3 gap-6 mb-6">
+                        <div class="convlstm-cell">
+                            <h4 class="text-white font-bold mb-2">时序建模</h4>
+                            <p class="text-gray-300 text-sm">ConvLSTM捕获跨帧动态特征</p>
+                        </div>
+                        <div class="convlstm-cell">
+                            <h4 class="text-white font-bold mb-2">注意力机制</h4>
+                            <p class="text-gray-300 text-sm">Temporal Attention权重分配</p>
+                        </div>
+                        <div class="convlstm-cell">
+                            <h4 class="text-white font-bold mb-2">运动补偿</h4>
+                            <p class="text-gray-300 text-sm">显式估计帧间运动</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- 时序融合数学模型 -->
+                <div class="formula-animated mb-8">
+                    <h3 class="text-xl font-bold text-white mb-4">时序融合数学模型</h3>
+                    <div class="text-white text-lg space-y-3">
+                        <div><strong>时序一致性损失:</strong></div>
+                        <div class="text-center text-2xl">L<sub>temporal</sub> = (1/T-1) Σ<sub>t=1</sub><sup>T-1</sup> ||h<sub>t</sub> - h<sub>t+1</sub>||<sub>2</sub><sup>2</sup></div>
+                        
+                        <div><strong>注意力权重计算:</strong></div>
+                        <div class="text-center text-2xl">Attention(Q,K,V) = softmax(QK<sup>T</sup>/√d)V</div>
+                        
+                        <div><strong>总损失函数:</strong></div>
+                        <div class="text-center text-2xl">L<sub>total</sub> = L<sub>detection</sub> + λ₁·L<sub>temporal</sub> + λ₂·L<sub>motion</sub></div>
+                    </div>
+                </div>
+                
+                <!-- 消融实验结果 -->
+                <div class="grid md:grid-cols-2 gap-8 mb-8">
+                    <div class="innovation-highlight">
+                        <h4 class="text-xl font-bold text-white mb-4">消融实验证明</h4>
+                        <div class="space-y-2">
+                            <div class="flex justify-between">
+                                <span class="text-gray-300">+ ConvLSTM</span>
+                                <span class="text-green-400 font-bold">+4.6%</span>
+                            </div>
+                            <div class="flex justify-between">
+                                <span class="text-gray-300">+ Temporal Attention</span>
+                                <span class="text-green-400 font-bold">+2.9%</span>
+                            </div>
+                            <div class="flex justify-between">
+                                <span class="text-gray-300">+ Motion Compensation</span>
+                                <span class="text-green-400 font-bold">+1.8%</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="innovation-highlight">
+                        <h4 class="text-xl font-bold text-white mb-4">技术创新点</h4>
+                        <ul class="text-gray-300 space-y-2 text-sm">
+                            <li>• 空间-时序联合建模</li>
+                            <li>• 运动补偿机制</li>
+                            <li>• 多尺度时序融合</li>
+                            <li>• 动态权重分配</li>
+                        </ul>
+                    </div>
+                </div>
+                
+                <!-- 性能指标 -->
+                <div class="grid md:grid-cols-4 gap-4">
+                    <div class="performance-metric">
+                        <div class="text-2xl font-bold text-orange-400 mono-font">+9.5%</div>
+                        <div class="text-sm text-gray-400">总体提升</div>
+                    </div>
+                    <div class="performance-metric">
+                        <div class="text-2xl font-bold text-orange-400 mono-font">95.3%</div>
+                        <div class="text-sm text-gray-400">时序一致性</div>
+                    </div>
+                    <div class="performance-metric">
+                        <div class="text-2xl font-bold text-orange-400 mono-font">λ₁=0.1</div>
+                        <div class="text-sm text-gray-400">时序权重</div>
+                    </div>
+                    <div class="performance-metric">
+                        <div class="text-2xl font-bold text-orange-400 mono-font">DTFN</div>
+                        <div class="text-sm text-gray-400">核心算法</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <!-- 智能输出模块详情 -->
+        <div id="intelligent-output-detail" class="module-detail-page">
+            <div class="max-w-6xl mx-auto p-6">
+                <button onclick="closeModuleDetail()" class="mb-6 flex items-center space-x-2 text-gray-300 hover:text-white transition-colors glass-effect px-4 py-2 rounded-xl">
+                    <i data-lucide="arrow-left" class="w-5 h-5"></i>
+                    <span>返回系统架构</span>
+                </button>
+                
+                <div class="text-center mb-12">
+                    <div class="w-32 h-32 mx-auto mb-6 bg-gradient-to-br from-yellow-400 to-orange-600 rounded-3xl flex items-center justify-center">
+                        <i data-lucide="target" class="w-16 h-16 text-white"></i>
+                    </div>
+                    <h1 class="text-5xl font-black text-white mb-4 glow-text">智能输出模块</h1>
+                    <p class="text-xl text-gray-300">Zero-Shot Learning + Trajectory Prediction</p>
+                </div>
+                
+                <!-- 轨迹预测可视化 -->
+                <div class="architecture-diagram mb-8">
+                    <h2 class="text-2xl font-bold text-white mb-6 flex items-center">
+                        <i data-lucide="trending-up" class="w-6 h-6 mr-2 text-yellow-400"></i>
+                        轨迹预测系统
+                    </h2>
+                    
+                    <div class="trajectory-path mb-6">
+                        <div class="trajectory-point" style="animation-delay: 0s;"></div>
+                        <div class="trajectory-point" style="animation-delay: 0.5s;"></div>
+                        <div class="trajectory-point" style="animation-delay: 1s;"></div>
+                        <div class="prediction-cone"></div>
+                    </div>
+                    
+                    <p class="text-gray-300 text-center">
+                        物理启发的轨迹预测：预测未来15帧（0.5秒）的物体位置
+                    </p>
+                </div>
+                
+                <!-- 零样本学习 -->
+                <div class="grid md:grid-cols-2 gap-8 mb-8">
+                    <div class="formula-animated">
+                        <h3 class="text-xl font-bold text-white mb-4">CLIP零样本适配</h3>
+                        <div class="text-white space-y-2">
+                            <div><strong>对比学习目标:</strong></div>
+                            <div>L<sub>clip</sub> = -log(exp(sim(v<sub>i</sub>, t<sub>i</sub>)/τ) / Σ<sub>j</sub> exp(sim(v<sub>i</sub>, t<sub>j</sub>)/τ))</div>
+                            
+                            <div><strong>零样本分类:</strong></div>
+                            <div>p(y|v) = softmax(sim(v, t<sub>y</sub>) / τ)</div>
+                        </div>
+                    </div>
+                    
+                    <div class="formula-animated">
+                        <h3 class="text-xl font-bold text-white mb-4">轨迹预测模型</h3>
+                        <div class="text-white space-y-2">
+                            <div><strong>位置预测:</strong></div>
+                            <div>s<sub>t</sub> = s₀ + v₀·t + ½·a·t² + ε<sub>nn</sub></div>
+                            
+                            <div><strong>物理约束:</strong></div>
+                            <div>a = a<sub>pred</sub> + g·(1-k<sub>air</sub>)</div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- 技术创新 -->
+                <div class="grid md:grid-cols-3 gap-6 mb-8">
+                    <div class="innovation-highlight">
+                        <h4 class="text-lg font-bold text-white mb-2">零样本学习</h4>
+                        <p class="text-gray-300 text-sm">5秒学会新类别，无需重训练模型</p>
+                        <div class="text-center mt-2">
+                            <span class="text-2xl font-bold text-green-400">82.1%</span>
+                            <div class="text-xs text-gray-400">5-shot准确率</div>
+                        </div>
+                    </div>
+                    <div class="innovation-highlight">
+                        <h4 class="text-lg font-bold text-white mb-2">轨迹预测</h4>
+                        <p class="text-gray-300 text-sm">预测未来0.5秒物体位置</p>
+                        <div class="text-center mt-2">
+                            <span class="text-2xl font-bold text-blue-400">24.2px</span>
+                            <div class="text-xs text-gray-400">15帧MSE误差</div>
+                        </div>
+                    </div>
+                    <div class="innovation-highlight">
+                        <h4 class="text-lg font-bold text-white mb-2">物理建模</h4>
+                        <p class="text-gray-300 text-sm">融合重力、空气阻力等物理约束</p>
+                        <div class="text-center mt-2">
+                            <span class="text-2xl font-bold text-purple-400">0.69</span>
+                            <div class="text-xs text-gray-400">IoU@15帧</div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- 性能指标 -->
+                <div class="grid md:grid-cols-4 gap-4">
+                    <div class="performance-metric">
+                        <div class="text-2xl font-bold text-yellow-400 mono-font">89.2%</div>
+                        <div class="text-sm text-gray-400">分类精度</div>
+                    </div>
+                    <div class="performance-metric">
+                        <div class="text-2xl font-bold text-yellow-400 mono-font">95.7%</div>
+                        <div class="text-sm text-gray-400">置信度</div>
+                    </div>
+                    <div class="performance-metric">
+                        <div class="text-2xl font-bold text-yellow-400 mono-font">15ms</div>
+                        <div class="text-sm text-gray-400">预测延迟</div>
+                    </div>
+                    <div class="performance-metric">
+                        <div class="text-2xl font-bold text-yellow-400 mono-font">CLIP</div>
+                        <div class="text-sm text-gray-400">零样本引擎</div>
+                    </div>
+                </div>
+            </div>
+        </div>

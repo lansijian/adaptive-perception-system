@@ -1,0 +1,25 @@
+<annotation>
+	<folder>jpg</folder>
+	<filename>rubbish2025\Mydataset\original_dataset\White_radish37.jpg</filename>
+	<source>
+		<database>hulan</database>
+	</source>
+	<size>
+		<width>522</width>
+		<height>500</height>
+		<depth>3</depth>
+	</size>
+		<segmented>0</segmented>
+	<object>
+		<name>kitchen_rubbish</name>
+		<pose>Unspecified</pose>
+		<truncated>0</truncated>
+		<difficult>0</difficult>
+		<bndbox>
+			<xmin>0.4175365344467641</xmin>
+			<ymin>217.95407098121086</ymin>
+			<xmax>171.39874739039666</xmax>
+			<ymax>411.89979123173276</ymax>
+		</bndbox>
+	</object>
+</annotation>

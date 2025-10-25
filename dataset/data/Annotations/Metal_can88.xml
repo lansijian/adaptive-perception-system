@@ -1,0 +1,37 @@
+<annotation>
+	<folder>jpg</folder>
+	<filename>rubbish2025\Mydataset\original_dataset\Metal_can88.jpg</filename>
+	<source>
+		<database>hulan</database>
+	</source>
+	<size>
+		<width>500</width>
+		<height>500</height>
+		<depth>3</depth>
+	</size>
+		<segmented>0</segmented>
+	<object>
+		<name>recyclable_rubbish</name>
+		<pose>Unspecified</pose>
+		<truncated>0</truncated>
+		<difficult>0</difficult>
+		<bndbox>
+			<xmin>227.88104089219328</xmin>
+			<ymin>116.54275092936803</ymin>
+			<xmax>352.78810408921936</xmax>
+			<ymax>390.14869888475835</ymax>
+		</bndbox>
+	</object>
+	<object>
+		<name>recyclable_rubbish</name>
+		<pose>Unspecified</pose>
+		<truncated>0</truncated>
+		<difficult>0</difficult>
+		<bndbox>
+			<xmin>21.933085501858727</xmin>
+			<ymin>93.86617100371747</ymin>
+			<xmax>140.89219330855016</xmax>
+			<ymax>340.70631970260223</ymax>
+		</bndbox>
+	</object>
+</annotation>

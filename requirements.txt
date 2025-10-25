@@ -1,0 +1,37 @@
+# 垃圾分类检测系统 - 依赖包
+# 安装: pip install -r requirements.txt
+
+# 核心依赖
+ultralytics==8.1.0
+torch>=2.0.0
+torchvision>=0.15.0
+
+# 数据处理
+opencv-python>=4.8.0
+numpy>=1.24.0
+Pillow>=10.0.0
+
+# 可视化
+matplotlib>=3.7.0
+seaborn>=0.12.0
+
+# 数据增强
+albumentations>=1.3.0
+
+# TTA融合
+ensemble-boxes>=1.0.9
+
+# 工具
+pyyaml>=6.0
+tqdm>=4.65.0
+pandas>=2.0.0
+
+# 可选依赖 (用于高级功能)
+tensorboard>=2.13.0  # 训练可视化
+onnx>=1.14.0         # 模型导出
+onnxruntime>=1.15.0  # ONNX推理
+
+# 开发依赖 (可选)
+pytest>=7.4.0        # 单元测试
+black>=23.0.0        # 代码格式化
+flake8>=6.0.0        # 代码检查

@@ -1,0 +1,116 @@
+MIT License
+
+Copyright (c) 2025 lansijian
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+---
+
+## Third-Party Licenses
+
+This project uses the following open-source software:
+
+### YOLOv8
+- License: AGPL-3.0
+- Copyright: Ultralytics
+- URL: https://github.com/ultralytics/ultralytics
+
+### CLIP
+- License: MIT
+- Copyright: OpenAI
+- URL: https://github.com/openai/CLIP
+
+### PyTorch
+- License: BSD-3-Clause
+- Copyright: Facebook AI Research (FAIR)
+- URL: https://github.com/pytorch/pytorch
+
+### Flask
+- License: BSD-3-Clause
+- Copyright: Pallets
+- URL: https://github.com/pallets/flask
+
+### TailwindCSS
+- License: MIT
+- Copyright: Tailwind Labs
+- URL: https://github.com/tailwindlabs/tailwindcss
+
+### Three.js
+- License: MIT
+- Copyright: three.js authors
+- URL: https://github.com/mrdoob/three.js
+
+### GSAP
+- License: Standard License (Free for non-commercial use)
+- Copyright: GreenSock
+- URL: https://greensock.com/gsap/
+
+### Chart.js
+- License: MIT
+- Copyright: Chart.js Contributors
+- URL: https://github.com/chartjs/Chart.js
+
+---
+
+## Data Attribution
+
+### Self-Collected Data (60%)
+- Copyright: lansijian
+- License: Full rights reserved
+- Usage: Academic and commercial use permitted
+
+### TrashNet Dataset (16%)
+- Authors: Gary Thung and Mindy Yang
+- License: MIT
+- Source: Stanford University
+
+### Waste Classification Data (12%)
+- Author: Sashaank Sekar
+- License: CC0 Public Domain
+- Source: Kaggle
+
+### TACO Dataset (7%)
+- Authors: Pedro F. Proença and Pedro Simões
+- License: CC BY 4.0
+- Source: University of Coimbra
+
+### Other Open-Source Data (5%)
+- Various sources with open licenses
+- All properly attributed in documentation
+
+---
+
+## Citation
+
+If you use this project in your research or application, please cite:
+
+```
+@software{v2_dtfn_2025,
+  author = {lansijian},
+  title = {V2-DTFN: Dynamic Temporal Fusion Network for Intelligent Waste Classification},
+  year = {2025},
+  url = {https://github.com/lansijian/V2-DTFN-Waste-Detection}
+}
+```
+
+---
+
+**For academic use**: Free with proper attribution  
+**For commercial use**: Contact for licensing agreement  
+**Contact**: [Project Email]

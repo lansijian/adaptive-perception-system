@@ -1,0 +1,37 @@
+<annotation>
+	<folder>jpg</folder>
+	<filename>rubbish2025\Mydataset\original_dataset\Plastic_bottle7.jpg</filename>
+	<source>
+		<database>hulan</database>
+	</source>
+	<size>
+		<width>500</width>
+		<height>500</height>
+		<depth>3</depth>
+	</size>
+		<segmented>0</segmented>
+	<object>
+		<name>recyclable_rubbish</name>
+		<pose>Unspecified</pose>
+		<truncated>0</truncated>
+		<difficult>0</difficult>
+		<bndbox>
+			<xmin>103.71747211895911</xmin>
+			<ymin>83.45724907063197</ymin>
+			<xmax>221.56133828996283</xmax>
+			<ymax>419.8884758364312</ymax>
+		</bndbox>
+	</object>
+	<object>
+		<name>recyclable_rubbish</name>
+		<pose>Unspecified</pose>
+		<truncated>0</truncated>
+		<difficult>0</difficult>
+		<bndbox>
+			<xmin>277.32342007434943</xmin>
+			<ymin>83.82899628252788</ymin>
+			<xmax>396.2825278810409</xmax>
+			<ymax>419.5167286245353</ymax>
+		</bndbox>
+	</object>
+</annotation>

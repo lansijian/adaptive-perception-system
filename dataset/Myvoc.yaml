@@ -1,0 +1,20 @@
+train: D:/rubbish_V2/dataset/data/train.txt
+val: D:/rubbish_V2/dataset/data/val.txt
+test: D:/rubbish_V2/dataset/data/test.txt
+
+
+# 增加的额外参数用于控制负样本数据读取和比例
+negative_setting:
+  neg_ratio: 1.7    # 小于等于0时，按原始官方配置训练，大于0时，控制正负样本。
+  use_extra_neg: True    # 是否使用额外数据
+  extra_neg_sources: {
+                          "dataset/neg_samples" : 90,    
+                          # "/path_to_extra_data_2/image_list.txt": 10
+                      }  # 存储为字典（图片文件夹或图片列表文件），{路径:读取数量}
+  fix_dataset_length: 3000  # 是否自定义每轮参与训练的图片数量
+
+# number of classes
+nc: 4
+
+# class names
+names: ['harmful_rubbish', 'other_rubbish', 'kitchen_rubbish', 'recyclable_rubbish']

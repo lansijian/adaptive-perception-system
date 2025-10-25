@@ -1,0 +1,37 @@
+<annotation>
+	<folder>jpg</folder>
+	<filename>rubbish2025\Mydataset\original_dataset\Potato90.jpg</filename>
+	<source>
+		<database>hulan</database>
+	</source>
+	<size>
+		<width>640</width>
+		<height>360</height>
+		<depth>3</depth>
+	</size>
+		<segmented>0</segmented>
+	<object>
+		<name>kitchen_rubbish</name>
+		<pose>Unspecified</pose>
+		<truncated>0</truncated>
+		<difficult>0</difficult>
+		<bndbox>
+			<xmin>258.8321167883212</xmin>
+			<ymin>105.83941605839415</ymin>
+			<xmax>369.92700729927003</xmax>
+			<ymax>224.0875912408759</ymax>
+		</bndbox>
+	</object>
+	<object>
+		<name>kitchen_rubbish</name>
+		<pose>Unspecified</pose>
+		<truncated>0</truncated>
+		<difficult>0</difficult>
+		<bndbox>
+			<xmin>376.66666666666663</xmin>
+			<ymin>247.47126436781605</ymin>
+			<xmax>505.74712643678157</xmax>
+			<ymax>316.3218390804597</ymax>
+		</bndbox>
+	</object>
+</annotation>

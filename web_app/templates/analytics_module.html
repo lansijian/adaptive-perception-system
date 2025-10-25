@@ -1,0 +1,220 @@
+    <!-- 📊 智能统计分析模块 -->
+    <section id="analytics-section" class="py-20 relative overflow-hidden">
+        <!-- 动态背景 -->
+        <div class="absolute inset-0 opacity-30">
+            <div class="absolute w-96 h-96 bg-cyan-500/20 rounded-full blur-3xl top-0 left-1/4 animate-pulse"></div>
+            <div class="absolute w-96 h-96 bg-purple-500/20 rounded-full blur-3xl bottom-0 right-1/4 animate-pulse" style="animation-delay: 1.5s;"></div>
+        </div>
+
+        <div class="max-w-7xl mx-auto px-6 relative z-10">
+            <!-- 标题区域 -->
+            <div class="text-center mb-16">
+                <div class="inline-flex items-center justify-center w-20 h-20 mb-6 bg-gradient-to-br from-cyan-500 via-blue-500 to-purple-600 rounded-2xl shadow-2xl relative group">
+                    <div class="absolute inset-0 bg-gradient-to-br from-cyan-500 to-purple-500 rounded-2xl blur-xl opacity-60 group-hover:opacity-100 transition-opacity duration-500 animate-pulse"></div>
+                    <i data-lucide="bar-chart-3" class="w-10 h-10 text-white relative z-10 group-hover:scale-110 transition-transform"></i>
+                </div>
+                <h2 class="text-5xl font-black text-white mb-4 tracking-tight">
+                    <span class="inline-block hover:scale-110 transition-transform cursor-pointer">智能统计</span>
+                    <span class="text-transparent bg-clip-text bg-gradient-to-r from-cyan-400 via-blue-400 to-purple-400 inline-block hover:scale-110 transition-transform cursor-pointer">分析</span>
+                </h2>
+                <p class="text-xl text-gray-400 mb-3">Smart Analytics Dashboard</p>
+                <div class="flex items-center justify-center gap-3 text-sm text-gray-500">
+                    <span class="flex items-center gap-1"><div class="w-2 h-2 bg-green-400 rounded-full animate-pulse"></div> 实时数据</span>
+                    <span>•</span>
+                    <span class="flex items-center gap-1"><div class="w-2 h-2 bg-cyan-400 rounded-full animate-pulse" style="animation-delay: 0.5s;"></div> AI洞察</span>
+                    <span>•</span>
+                    <span class="flex items-center gap-1"><div class="w-2 h-2 bg-purple-400 rounded-full animate-pulse" style="animation-delay: 1s;"></div> 趋势预测</span>
+                </div>
+            </div>
+
+            <!-- 统计概览卡片 -->
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-6 mb-12">
+                <!-- 总检测次数 -->
+                <div class="glass-effect rounded-2xl p-6 border border-cyan-400/30 hover:border-cyan-400/60 transition-all hover:scale-105 group">
+                    <div class="flex items-center justify-between mb-4">
+                        <div class="w-12 h-12 bg-cyan-400/20 rounded-xl flex items-center justify-center group-hover:scale-110 transition-transform">
+                            <i data-lucide="activity" class="w-6 h-6 text-cyan-400"></i>
+                        </div>
+                        <div class="text-xs text-green-400 font-bold flex items-center gap-1">
+                            <i data-lucide="trending-up" class="w-3 h-3"></i>
+                            +12.5%
+                        </div>
+                    </div>
+                    <div class="text-3xl font-black text-white mb-1 mono-font" id="total-detections">1,247</div>
+                    <div class="text-sm text-gray-400">总检测次数</div>
+                </div>
+
+                <!-- 平均准确率 -->
+                <div class="glass-effect rounded-2xl p-6 border border-green-400/30 hover:border-green-400/60 transition-all hover:scale-105 group">
+                    <div class="flex items-center justify-between mb-4">
+                        <div class="w-12 h-12 bg-green-400/20 rounded-xl flex items-center justify-center group-hover:scale-110 transition-transform">
+                            <i data-lucide="target" class="w-6 h-6 text-green-400"></i>
+                        </div>
+                        <div class="text-xs text-green-400 font-bold flex items-center gap-1">
+                            <i data-lucide="trending-up" class="w-3 h-3"></i>
+                            +2.3%
+                        </div>
+                    </div>
+                    <div class="text-3xl font-black text-white mb-1 mono-font" id="avg-accuracy">89.2%</div>
+                    <div class="text-sm text-gray-400">平均准确率</div>
+                </div>
+
+                <!-- 平均延迟 -->
+                <div class="glass-effect rounded-2xl p-6 border border-purple-400/30 hover:border-purple-400/60 transition-all hover:scale-105 group">
+                    <div class="flex items-center justify-between mb-4">
+                        <div class="w-12 h-12 bg-purple-400/20 rounded-xl flex items-center justify-center group-hover:scale-110 transition-transform">
+                            <i data-lucide="zap" class="w-6 h-6 text-purple-400"></i>
+                        </div>
+                        <div class="text-xs text-green-400 font-bold flex items-center gap-1">
+                            <i data-lucide="trending-down" class="w-3 h-3"></i>
+                            -8.1%
+                        </div>
+                    </div>
+                    <div class="text-3xl font-black text-white mb-1 mono-font" id="avg-latency">6.4ms</div>
+                    <div class="text-sm text-gray-400">平均延迟</div>
+                </div>
+
+                <!-- 今日检测 -->
+                <div class="glass-effect rounded-2xl p-6 border border-orange-400/30 hover:border-orange-400/60 transition-all hover:scale-105 group">
+                    <div class="flex items-center justify-between mb-4">
+                        <div class="w-12 h-12 bg-orange-400/20 rounded-xl flex items-center justify-center group-hover:scale-110 transition-transform">
+                            <i data-lucide="calendar" class="w-6 h-6 text-orange-400"></i>
+                        </div>
+                        <div class="text-xs text-green-400 font-bold flex items-center gap-1">
+                            <i data-lucide="trending-up" class="w-3 h-3"></i>
+                            +18.7%
+                        </div>
+                    </div>
+                    <div class="text-3xl font-black text-white mb-1 mono-font" id="today-detections">156</div>
+                    <div class="text-sm text-gray-400">今日检测</div>
+                </div>
+            </div>
+
+            <!-- 主要图表区域 -->
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-8 mb-12">
+                <!-- 垃圾分类分布 -->
+                <div class="glass-effect rounded-2xl p-8 border border-cyan-400/30 hover:border-cyan-400/50 transition-all">
+                    <div class="flex items-center justify-between mb-6">
+                        <h3 class="text-2xl font-bold text-white flex items-center gap-3">
+                            <i data-lucide="pie-chart" class="w-6 h-6 text-cyan-400"></i>
+                            垃圾分类分布
+                        </h3>
+                        <div class="text-xs text-gray-400 mono-font">实时数据</div>
+                    </div>
+                    <div class="relative">
+                        <canvas id="category-pie-chart" height="280"></canvas>
+                    </div>
+                    <!-- 图例 -->
+                    <div class="grid grid-cols-2 gap-3 mt-6">
+                        <div class="flex items-center gap-2">
+                            <div class="w-3 h-3 rounded-full bg-cyan-400"></div>
+                            <span class="text-sm text-gray-300">塑料瓶</span>
+                            <span class="text-xs text-cyan-400 font-bold ml-auto">35%</span>
+                        </div>
+                        <div class="flex items-center gap-2">
+                            <div class="w-3 h-3 rounded-full bg-green-400"></div>
+                            <span class="text-sm text-gray-300">纸张</span>
+                            <span class="text-xs text-green-400 font-bold ml-auto">28%</span>
+                        </div>
+                        <div class="flex items-center gap-2">
+                            <div class="w-3 h-3 rounded-full bg-orange-400"></div>
+                            <span class="text-sm text-gray-300">金属罐</span>
+                            <span class="text-xs text-orange-400 font-bold ml-auto">22%</span>
+                        </div>
+                        <div class="flex items-center gap-2">
+                            <div class="w-3 h-3 rounded-full bg-purple-400"></div>
+                            <span class="text-sm text-gray-300">其他</span>
+                            <span class="text-xs text-purple-400 font-bold ml-auto">15%</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 性能趋势 -->
+                <div class="glass-effect rounded-2xl p-8 border border-purple-400/30 hover:border-purple-400/50 transition-all">
+                    <div class="flex items-center justify-between mb-6">
+                        <h3 class="text-2xl font-bold text-white flex items-center gap-3">
+                            <i data-lucide="trending-up" class="w-6 h-6 text-purple-400"></i>
+                            性能趋势
+                        </h3>
+                        <div class="flex gap-2">
+                            <button class="text-xs px-3 py-1 rounded-lg bg-purple-400/20 text-purple-400 border border-purple-400/40 hover:bg-purple-400/30 transition-colors">7天</button>
+                            <button class="text-xs px-3 py-1 rounded-lg text-gray-400 hover:bg-gray-700/30 transition-colors">30天</button>
+                        </div>
+                    </div>
+                    <div class="relative">
+                        <canvas id="performance-line-chart" height="280"></canvas>
+                    </div>
+                </div>
+            </div>
+
+            <!-- AI洞察与建议 -->
+            <div class="glass-effect rounded-2xl p-8 border border-yellow-400/30 mb-12">
+                <div class="flex items-center gap-3 mb-6">
+                    <div class="w-12 h-12 bg-yellow-400/20 rounded-xl flex items-center justify-center">
+                        <i data-lucide="lightbulb" class="w-6 h-6 text-yellow-400"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold text-white">AI智能洞察</h3>
+                    <div class="ml-auto text-xs text-gray-400 mono-font">基于V2-DTFN分析</div>
+                </div>
+                
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                    <!-- 洞察1 -->
+                    <div class="bg-gradient-to-br from-cyan-500/10 to-blue-500/10 rounded-xl p-6 border border-cyan-400/30 hover:border-cyan-400/60 transition-all group">
+                        <div class="flex items-start gap-3 mb-3">
+                            <i data-lucide="alert-circle" class="w-5 h-5 text-cyan-400 mt-1"></i>
+                            <div>
+                                <h4 class="text-white font-bold mb-2">塑料垃圾占比最高</h4>
+                                <p class="text-sm text-gray-300 leading-relaxed">塑料瓶检测量占总量35%，建议优化塑料回收策略，增加分类精度。</p>
+                            </div>
+                        </div>
+                        <div class="flex items-center gap-2 mt-4">
+                            <div class="text-xs text-cyan-400 font-bold">置信度: 94.2%</div>
+                            <div class="ml-auto text-xs text-gray-500">2小时前</div>
+                        </div>
+                    </div>
+
+                    <!-- 洞察2 -->
+                    <div class="bg-gradient-to-br from-green-500/10 to-emerald-500/10 rounded-xl p-6 border border-green-400/30 hover:border-green-400/60 transition-all group">
+                        <div class="flex items-start gap-3 mb-3">
+                            <i data-lucide="trending-up" class="w-5 h-5 text-green-400 mt-1"></i>
+                            <div>
+                                <h4 class="text-white font-bold mb-2">准确率持续提升</h4>
+                                <p class="text-sm text-gray-300 leading-relaxed">近7天准确率提升2.3%，时序融合算法效果显著，建议保持当前参数。</p>
+                            </div>
+                        </div>
+                        <div class="flex items-center gap-2 mt-4">
+                            <div class="text-xs text-green-400 font-bold">趋势: +2.3%</div>
+                            <div class="ml-auto text-xs text-gray-500">实时更新</div>
+                        </div>
+                    </div>
+
+                    <!-- 洞察3 -->
+                    <div class="bg-gradient-to-br from-purple-500/10 to-pink-500/10 rounded-xl p-6 border border-purple-400/30 hover:border-purple-400/60 transition-all group">
+                        <div class="flex items-start gap-3 mb-3">
+                            <i data-lucide="zap" class="w-5 h-5 text-purple-400 mt-1"></i>
+                            <div>
+                                <h4 class="text-white font-bold mb-2">推理速度优化</h4>
+                                <p class="text-sm text-gray-300 leading-relaxed">平均延迟降至6.4ms，GPU利用率87%，系统性能达到最优状态。</p>
+                            </div>
+                        </div>
+                        <div class="flex items-center gap-2 mt-4">
+                            <div class="text-xs text-purple-400 font-bold">优化: -8.1%</div>
+                            <div class="ml-auto text-xs text-gray-500">5分钟前</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 操作按钮 -->
+            <div class="flex items-center justify-center gap-4">
+                <button id="export-stats" class="group flex items-center gap-3 bg-gradient-to-r from-cyan-500 to-blue-600 hover:from-cyan-600 hover:to-blue-700 text-white font-bold px-8 py-4 rounded-xl transition-all duration-300 hover:scale-105 hover:shadow-xl hover:shadow-cyan-400/50">
+                    <i data-lucide="download" class="w-5 h-5 group-hover:animate-bounce"></i>
+                    导出统计报告
+                </button>
+                <button id="refresh-stats" class="group flex items-center gap-3 glass-effect text-white font-bold px-8 py-4 rounded-xl border border-purple-400/30 hover:border-purple-400/60 transition-all duration-300 hover:scale-105">
+                    <i data-lucide="refresh-cw" class="w-5 h-5 group-hover:rotate-180 transition-transform duration-500"></i>
+                    刷新数据
+                </button>
+            </div>
+        </div>
+    </section>

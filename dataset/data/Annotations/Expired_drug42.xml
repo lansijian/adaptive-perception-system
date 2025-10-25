@@ -1,0 +1,37 @@
+<annotation>
+	<folder>jpg</folder>
+	<filename>rubbish2025\Mydataset\original_dataset\Expired_drug42.jpg</filename>
+	<source>
+		<database>hulan</database>
+	</source>
+	<size>
+		<width>667</width>
+		<height>500</height>
+		<depth>3</depth>
+	</size>
+		<segmented>0</segmented>
+	<object>
+		<name>harmful_rubbish</name>
+		<pose>Unspecified</pose>
+		<truncated>0</truncated>
+		<difficult>0</difficult>
+		<bndbox>
+			<xmin>0.22862453531599414</xmin>
+			<ymin>84.9442379182156</ymin>
+			<xmax>371.6040892193309</xmax>
+			<ymax>406.5055762081784</ymax>
+		</bndbox>
+	</object>
+	<object>
+		<name>harmful_rubbish</name>
+		<pose>Unspecified</pose>
+		<truncated>0</truncated>
+		<difficult>0</difficult>
+		<bndbox>
+			<xmin>355.2472118959108</xmin>
+			<ymin>70.07434944237919</ymin>
+			<xmax>666.0</xmax>
+			<ymax>494.9814126394052</ymax>
+		</bndbox>
+	</object>
+</annotation>

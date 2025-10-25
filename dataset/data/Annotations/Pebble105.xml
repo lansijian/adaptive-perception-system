@@ -1,0 +1,37 @@
+<annotation>
+	<folder>jpg</folder>
+	<filename>rubbish2025\Mydataset\original_dataset\Pebble105.jpg</filename>
+	<source>
+		<database>hulan</database>
+	</source>
+	<size>
+		<width>800</width>
+		<height>854</height>
+		<depth>3</depth>
+	</size>
+		<segmented>0</segmented>
+	<object>
+		<name>other_rubbish</name>
+		<pose>Unspecified</pose>
+		<truncated>0</truncated>
+		<difficult>0</difficult>
+		<bndbox>
+			<xmin>492.03821656050957</xmin>
+			<ymin>286.87261146496814</ymin>
+			<xmax>750.6369426751592</xmax>
+			<ymax>498.33757961783436</ymax>
+		</bndbox>
+	</object>
+	<object>
+		<name>other_rubbish</name>
+		<pose>Unspecified</pose>
+		<truncated>0</truncated>
+		<difficult>0</difficult>
+		<bndbox>
+			<xmin>58.28025477707007</xmin>
+			<ymin>376.04458598726114</ymin>
+			<xmax>276.1146496815287</xmax>
+			<ymax>705.343949044586</ymax>
+		</bndbox>
+	</object>
+</annotation>

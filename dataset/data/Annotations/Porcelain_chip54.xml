@@ -1,0 +1,37 @@
+<annotation>
+	<folder>jpg</folder>
+	<filename>rubbish2025\Mydataset\original_dataset\Porcelain_chip54.jpg</filename>
+	<source>
+		<database>hulan</database>
+	</source>
+	<size>
+		<width>500</width>
+		<height>667</height>
+		<depth>3</depth>
+	</size>
+		<segmented>0</segmented>
+	<object>
+		<name>other_rubbish</name>
+		<pose>Unspecified</pose>
+		<truncated>0</truncated>
+		<difficult>0</difficult>
+		<bndbox>
+			<xmin>240.78498293515358</xmin>
+			<ymin>67.20307167235498</ymin>
+			<xmax>344.0273037542662</xmax>
+			<ymax>177.95392491467578</ymax>
+		</bndbox>
+	</object>
+	<object>
+		<name>other_rubbish</name>
+		<pose>Unspecified</pose>
+		<truncated>0</truncated>
+		<difficult>0</difficult>
+		<bndbox>
+			<xmin>54.26621160409556</xmin>
+			<ymin>204.23378839590447</ymin>
+			<xmax>168.77133105802048</xmax>
+			<ymax>328.63651877133105</ymax>
+		</bndbox>
+	</object>
+</annotation>
