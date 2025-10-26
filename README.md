@@ -33,9 +33,29 @@
 
 ### 📸 系统架构
 
+<img src="photos/系统架构图.jpg" alt="V2-DTFN系统架构" width="800"/>
+
+*V2-DTFN完整系统架构:从数据采集到智能决策*
+
+</div>
+
+<div align="center">
+
+### 🔧 算法架构
+
 <img src="photos/算法架构.jpg" alt="V2-DTFN算法架构" width="800"/>
 
 *V2-DTFN核心算法架构:时序融合+零样本学习+轨迹预测*
+
+</div>
+
+<div align="center">
+
+### 🛠️ 硬件集成
+
+<img src="photos/设备架构图.jpg" alt="硬件设备架构" width="700"/>
+
+*智能垃圾桶硬件集成方案:相机+主机+机械结构*
 
 </div>
 
@@ -212,8 +232,8 @@ rubbish_V2/
 
 ```bash
 # 📥 克隆项目
-git clone https://github.com/lansijian/V2-DTFN-Waste-Detection.git
-cd rubbish_V2
+git clone https://github.com/lansijian/adaptive-perception-system.git
+cd adaptive-perception-system
 
 # 📦 安装依赖
 pip install -r v2_requirements.txt
@@ -286,6 +306,10 @@ python start_web_app.py
 <div align="center">
 
 **🎮 沉浸式体验** | **🧠 神经网络可视化** | **🎯 3D轨迹渲染** | **⚙️ 超参数调优**
+
+<img src="photos/前端.jpg" alt="Web交互界面" width="900"/>
+
+*沉浸式AI交互界面:CNN Explainer风格神经网络可视化 + 实时性能监控*
 
 </div>
 
@@ -653,7 +677,7 @@ python start_web_app.py
 
 ### ⭐ 如果这个项目对你有帮助,请给个Star支持一下!
 
-[![GitHub stars](https://img.shields.io/github/stars/lansijian/V2-DTFN-Waste-Detection?style=social)](https://github.com/lansijian/V2-DTFN-Waste-Detection)
+[![GitHub stars](https://img.shields.io/github/stars/lansijian/adaptive-perception-system?style=social)](https://github.com/lansijian/adaptive-perception-system)
 
 </div>
 
